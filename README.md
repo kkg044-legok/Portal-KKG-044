@@ -1,1 +1,8 @@
-# Portal-KKG-044
+# Portal KKG 044 — versi awal
+1. Buat project Apps Script standalone. Salin backend/Code.gs dan manifest appsscript.json. Jalankan setupApplication, beri izin Drive dan Spreadsheet.
+2. Deploy Web App, execute as me, akses Anyone (jika kebijakan akun mengizinkan). Salin URL /exec ke config.json.
+3. Upload index.html dan config.json ke GitHub Pages atau Netlify. Jangan upload folder backend ke repository publik. Buka melalui HTTPS, bukan file lokal.
+4. Login admin dengan password awal yang disepakati, segera ganti. Buat tahun, kegiatan, sesi, unggah template. Posisi X/Y relatif dari kiri/atas, ukuran font pt. Unduh contoh dan sesuaikan. Unggah gambar PNG/JPG atau PDF, lampiran berikutnya tanpa centang ganti.
+5. Peserta mengisi nama dan instansi, menyimpan kode bukti presensi, mencari nama dan instansi yang sama persis, lalu menggunakan kode untuk unduhan. Verifikasi dengan kode kegiatan dan kode bukti.
+
+Batasan versi awal: belum ada editor drag-and-drop, banner upload, QR otomatis, revisi peserta publik, ZIP massal, snapshot penerbitan, restore, log lengkap, statistik lengkap, atau impor Excel. PDF dibuat di browser menggunakan template yang dikirim backend setelah validasi; bukan tanda tangan digital. Font Helvetica terbatas pada karakter yang didukung. Jangan gunakan untuk penerbitan resmi sebelum pengujian akses, konkurensi, privasi, dan keamanan. Hash password SHA-256 bersalt merupakan implementasi awal, bukan KDF kuat; gunakan password panjang acak. Pembatasan login global dapat menghambat admin. Kode bukti berfungsi sebagai rahasia unduhan; jangan dipublikasikan. CDN memerlukan internet. Belum diuji dengan akun Google atau hosting nyata. Backup hanya salinan spreadsheet, bukan file template. Data utama disimpan sebagai JSON per baris dengan kolom nama/instansi untuk inspeksi.
