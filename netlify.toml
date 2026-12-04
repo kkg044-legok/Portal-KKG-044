@@ -1,0 +1,6 @@
+# This is a plain static site (index.html + config.json) — no static site
+# generator is used. These settings override the "hugo" / "public" values
+# configured in the Netlify UI.
+[build]
+  command = "echo 'Static site, no build step required'"
+  publish = "."
