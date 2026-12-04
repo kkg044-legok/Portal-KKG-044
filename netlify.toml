@@ -1,0 +1,5 @@
+# This is a plain static site (index.html + config.json) — no build step is needed.
+# These settings override the dashboard's "hugo" build command and "public" publish directory.
+[build]
+  command = "echo 'Static site: no build step required'"
+  publish = "."
